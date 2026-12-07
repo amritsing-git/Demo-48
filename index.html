@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sam | Fitness & Lifestyle</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ font-family:Arial,sans-serif;
+ background:#0b100e;
+ color:#fff;
+ line-height:1.6;
+}
+:root{--lime:#c7f36b;--muted:#aab5ad}
+.container{width:90%;max-width:1100px;margin:auto}
+nav{
+ height:75px;display:flex;align-items:center;
+ justify-content:space-between;border-bottom:1px solid #ffffff18;
+}
+.logo{font-size:24px;font-weight:900;letter-spacing:2px}
+.logo span{color:var(--lime)}
+nav a{color:white;text-decoration:none}
+.navlinks{display:flex;gap:25px}
+.navlinks a:hover{color:var(--lime)}
+.btn{
+ display:inline-block;background:var(--lime);color:#10150d;
+ padding:13px 23px;border-radius:30px;
+ text-decoration:none;font-weight:bold;
+ transition:.3s;
+}
+.btn:hover{transform:translateY(-3px)}
+.hero{
+ display:grid;grid-template-columns:1.1fr .9fr;
+ align-items:center;gap:50px;padding:85px 0;
+}
+.tag{color:var(--lime);letter-spacing:2px;font-size:13px;font-weight:bold}
+h1{font-size:clamp(45px,7vw,75px);line-height:1.05;margin:20px 0}
+h1 span{color:var(--lime)}
+.hero p{color:var(--muted);font-size:17px;margin-bottom:28px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap}
+.outline{
+ padding:12px 22px;border:1px solid #ffffff55;
+ border-radius:30px;text-decoration:none;color:white;
+}
+.profile{
+ width:100%;max-width:430px;aspect-ratio:1;
+ padding:10px;border-radius:30px;
+ background:linear-gradient(135deg,#c7f36b,#293b30,#c7f36b);
+ margin:auto;position:relative;
+}
+.profile img{
+ width:100%;height:100%;object-fit:cover;
+ border-radius:23px;display:block;
+}
+.photo-label{
+ position:absolute;bottom:25px;left:-15px;
+ background:white;color:#111;padding:13px 18px;
+ border-radius:12px;font-weight:bold;
+}
+.stats{
+ display:flex;gap:35px;margin-top:38px;
+}
+.stats strong{display:block;font-size:24px}
+.stats small{color:var(--muted)}
+section{padding:75px 0}
+.heading{margin-bottom:35px}
+.heading small{color:var(--lime);letter-spacing:2px}
+h2{font-size:38px;line-height:1.2;margin:10px 0}
+.heading p,.about p{color:var(--muted)}
+.about-grid{
+ display:grid;grid-template-columns:.8fr 1.2fr;
+ gap:35px;align-items:center;
+}
+.about-box{
+ background:linear-gradient(145deg,#1c2920,#121914);
+ padding:35px;border:1px solid #ffffff15;
+ border-radius:22px;
+}
+.about-box strong{font-size:55px;color:var(--lime)}
+.about p{margin:15px 0}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.pills span{
+ border:1px solid #ffffff30;padding:7px 15px;
+ border-radius:30px;font-size:13px;
+}
+.cards{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+}
+.card{
+ background:#151e19;border:1px solid #ffffff15;
+ border-radius:20px;padding:27px;transition:.3s;
+}
+.card:hover{transform:translateY(-6px);border-color:var(--lime)}
+.icon{font-size:35px;margin-bottom:15px}
+.card h3{margin-bottom:10px}
+.card p{color:var(--muted);font-size:14px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.tile{
+ min-height:200px;padding:25px;border-radius:20px;
+ display:flex;flex-direction:column;justify-content:end;
+ background:linear-gradient(145deg,#304332,#111a14);
+ text-decoration:none;color:white;
+ border:1px solid #ffffff15;
+}
+.tile small{color:var(--lime);letter-spacing:2px}
+.tile h3{font-size:22px;margin-top:8px}
+.cta{
+ background:var(--lime);color:#111;
+ padding:45px;border-radius:25px;
+ display:flex;align-items:center;
+ justify-content:space-between;gap:20px;
+}
+.cta h2{max-width:600px}
+.cta p{color:#39452f}
+.cta .btn{background:#111;color:white}
+footer{
+ border-top:1px solid #ffffff20;
+ padding:30px 0;color:var(--muted);
+}
+.footer{
+ display:flex;justify-content:space-between;gap:15px;
+ flex-wrap:wrap;
+}
+footer a{color:white;text-decoration:none;margin-left:15px}
+@media(max-width:750px){
+ .navlinks{display:none}
+ .hero{grid-template-columns:1fr;padding:55px 0;gap:40px}
+ .profile{max-width:340px}
+ .about-grid{grid-template-columns:1fr}
+ .cards,.tiles{grid-template-columns:1fr}
+ .stats{gap:20px}
+ h2{font-size:30px}
+ .cta{display:block;padding:30px}
+ .cta .btn{margin-top:20px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="container">
+<nav>
+ <a class="logo" href="#">SAM<span>.</span>FIT</a>
+ <div class="navlinks">
+  <a href="#about">About</a>
+  <a href="#focus">My Focus</a>
+  <a href="#content">Content</a>
+ </div>
+ <a class="btn" href="https://www.instagram.com/the_sam_fit/" target="_blank">Follow Me ↗</a>
+</nav>
+</header>
+
+<main>
+
+<div class="container hero">
+ <div>
+  <div class="tag">FITNESS • LIFESTYLE • REAL PROGRESS</div>
+  <h1>Stronger Habits.<br><span>Real Results.</span></h1>
+  <p>
+   A realistic fitness journey built around training,
+   better food choices and discipline. Sharing experiments,
+   lessons and everyday progress.
+  </p>
+  <div class="buttons">
+   <a class="btn" href="https://www.instagram.com/the_sam_fit/" target="_blank">Follow on Instagram ↗</a>
+   <a class="outline" href="https://www.youtube.com/@thesamfit" target="_blank">Watch YouTube</a>
+  </div>
+  <div class="stats">
+   <div><strong>49</strong><small>Posts</small></div>
+   <div><strong>111</strong><small>Followers</small></div>
+   <div><strong>100%</strong><small>Real Journey</small></div>
+  </div>
+ </div>
+
+ <div class="profile">
+  <img src="gym-photo.jpg" alt="Sam at the gym">
+  <div class="photo-label">PROGRESS OVER PERFECTION.</div>
+ </div>
+</div>
+
+<section id="about">
+<div class="container about-grid">
+ <div class="about-box">
+  <strong>01</strong>
+  <p>Small daily actions. Consistency over shortcuts.
+  A fitness journey shared honestly.</p>
+ </div>
+ <div>
+  <div class="tag">MEET SAM</div>
+  <h2>Fitness That Fits Real Life.</h2>
+  <p>
+   Welcome to Sam | Fitness & Lifestyle.
+   This space is about building better habits one day
+   at a time — from gym sessions and food experiments
+   to the discipline behind the scenes.
+  </p>
+  <p>
+   No overnight transformations. Just showing up,
+   learning what works and keeping the journey real.
+  </p>
+  <div class="pills">
+   <span>Training</span>
+   <span>Diet</span>
+   <span>Discipline</span>
+   <span>Lifestyle</span>
+  </div>
+ </div>
+</div>
+</section>
+
+<section id="focus">
+<div class="container">
+ <div class="heading">
+  <small>WHAT YOU'LL FIND HERE</small>
+  <h2>Simple Habits. Strong Foundation.</h2>
+  <p>Practical fitness content and honest experiments.</p>
+ </div>
+
+ <div class="cards">
+  <div class="card">
+   <div class="icon">🏋️</div>
+   <h3>Training</h3>
+   <p>Gym sessions, exercise routines and the work
+   that goes into getting stronger.</p>
+  </div>
+  <div class="card">
+   <div class="icon">🥗</div>
+   <h3>Diet & Food</h3>
+   <p>Meal ideas, food choices and everyday
+   nutrition inspiration.</p>
+  </div>
+  <div class="card">
+   <div class="icon">⚡</div>
+   <h3>Discipline</h3>
+   <p>Testing fitness habits and sharing what
+   helps make consistency easier.</p>
+  </div>
+ </div>
+</div>
+</section>
+
+<section id="content">
+<div class="container">
+ <div class="heading">
+  <small>EXPLORE THE JOURNEY</small>
+  <h2>More Than Just Workouts.</h2>
+  <p>Fitness, food and lifestyle — all part of the bigger picture.</p>
+ </div>
+
+ <div class="tiles">
+  <a class="tile" href="https://www.instagram.com/the_sam_fit/" target="_blank">
+   <small>01 / MOVE</small>
+   <h3>Training & Exercise ↗</h3>
+  </a>
+  <a class="tile" href="https://www.instagram.com/the_sam_fit/" target="_blank">
+   <small>02 / FUEL</small>
+   <h3>Food & Diet ↗</h3>
+  </a>
+  <a class="tile" href="https://www.instagram.com/the_sam_fit/" target="_blank">
+   <small>03 / LIVE</small>
+   <h3>Fitness Lifestyle ↗</h3>
+  </a>
+ </div>
+</div>
+</section>
+
+<section class="container">
+ <div class="cta">
+  <div>
+   <h2>Follow The Experiment. Build Your Progress.</h2>
+   <p>Join Sam's fitness and lifestyle journey.</p>
+  </div>
+  <a class="btn" href="https://www.instagram.com/the_sam_fit/" target="_blank">Let's Connect ↗</a>
+ </div>
+</section>
+
+</main>
+
+<footer>
+<div class="container footer">
+ <span>© 2026 SAM.FIT | Fitness & Lifestyle</span>
+ <div>
+  <a href="https://www.instagram.com/the_sam_fit/" target="_blank">Instagram</a>
+  <a href="https://www.youtube.com/@thesamfit" target="_blank">YouTube</a>
+ </div>
+</div>
+</footer>
+
+</body>
+</html>
